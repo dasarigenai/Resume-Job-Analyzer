@@ -1,5 +1,14 @@
 # 📄 AI Resume Job Match Analyzer
 
+## Live Demo
+
+Try the application here:
+
+[Resume Job Analyzer – Live Demo](https://resume-job-analyzer-6j56dgf7kvvfipzknk6f4c.streamlit.app/)
+
+## GitHub Repository
+
+[View Source Code](https://github.com/dasarigenai/Resume-Job-Analyzer)
 An AI-powered Resume ATS Analyzer built using Python and Streamlit. This application compares a resume with a job description, calculates an ATS score, identifies matched and missing skills, performs semantic similarity analysis, and provides AI-based recommendations to improve the resume.
 
 ---
